@@ -1,0 +1,4 @@
+{
+  "name": "thoughtworks-trains",
+  "java.testCommand": "mvn test {maven-classes}"
+}
